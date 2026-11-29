@@ -1,0 +1,22 @@
+# Data manipulation and numerical analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Jupyter notebooks
+jupyter
+ipykernel
+
+# Excel integration
+openpyxl
+
+# MySQL connectivity
+sqlalchemy
+pymysql
+
+# Statistics and forecasting
+scipy
+statsmodels
