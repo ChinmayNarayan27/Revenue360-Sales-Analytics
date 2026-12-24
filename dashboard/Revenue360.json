@@ -1,0 +1,7 @@
+{
+ "name":"Revenue360 | NovaRetail",
+ "dataColors":["#008780","#16365B","#57BBAF","#416F99","#DA8740","#79599F"],
+ "background":"#FFFFFF","foreground":"#122F50","tableAccent":"#008780",
+ "good":"#11734B","neutral":"#AC670B","bad":"#C83A43",
+ "textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":13,"color":"#122F50"},"label":{"fontFace":"Segoe UI","fontSize":10,"color":"#243C58"}}
+}
